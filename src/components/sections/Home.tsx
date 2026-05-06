@@ -175,7 +175,7 @@ export default function HomeSection({ setActiveTab }: { setActiveTab: (tab: stri
 
           <motion.a
             variants={itemVariants}
-            href="https://drive.google.com/file/d/1e4Cgk3Bns_cJaDHpzr6BL4_IN27V-rDq/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1l4rrvUeiSv6FbGmS61deyV5Nd6EgX4a5/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 rounded-full border border-slate-200 bg-white px-6 py-2.5 text-sm font-medium text-slate-700 transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700"
